@@ -1,0 +1,8 @@
+.block{
+    margin:0 100px;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
